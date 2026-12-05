@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05 12:49 UTC",
+  "updated_utc": "2026-12-05 18:40 UTC",
   "fx_live": true,
   "power_live": true,
   "live_commodities_count": 21,
@@ -171,7 +171,7 @@
     "ZWG": 2,
     "ZWL": 2
   },
-  "power_eur_mwh": 260.62,
+  "power_eur_mwh": 257.57,
   "commodities": {
     "gas": 3.584,
     "oil": 0.5763,

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12 07:13 UTC",
+  "updated_utc": "2026-12-12 12:57 UTC",
   "fx_live": true,
   "power_live": true,
   "live_commodities_count": 21,
@@ -171,11 +171,11 @@
     "ZWG": 26.4531,
     "ZWL": 26.4531
   },
-  "power_eur_mwh": 192.94,
+  "power_eur_mwh": 157.38,
   "commodities": {
     "gas": 3.971,
     "oil": 0.5223,
-    "diesel": 0.8475,
+    "diesel": 0.8504,
     "steel": 1.6006,
     "copper": 12.046,
     "aluminum": 2.791,
@@ -190,8 +190,8 @@
     "soybeans": 0.4645,
     "soyoil": 1.2494,
     "sugar": 0.3865,
-    "coffee": 5.9415,
-    "cocoa": 5.151,
+    "coffee": 6.1553,
+    "cocoa": 5.305,
     "cotton": 2.0333,
     "rice": 0.0041
   }
